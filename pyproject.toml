@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "active-liveness-challenge-generator"
+version = "0.1.0"
+description = "Generate a random-but-reproducible sequence of liveness challenges (blink, turn, smile) and verify the observed actions against it."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["liveness-detection", "active-liveness", "challenge-response", "anti-spoofing", "kyc", "ekyc", "face-verification"]
+
+[project.scripts]
+challenges = "challenges.__main__:main"
+
+[tool.setuptools]
+packages = ["challenges"]
